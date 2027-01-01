@@ -26,7 +26,7 @@ dotnet tool restore
 if (Test-Path reference) { Remove-Item reference -Recurse }
 Invoke-DocFX metadata docfx.json
 
-# 2. Replace DocFX's <xref> tags with plain names, e.g. `Show`, as GitHub can't display them
+# 2. Tidy the Markdown: replace DocFX's <xref> tags with plain names, as GitHub can't display them
 foreach ($file in Get-ChildItem reference/*.md) {
     $text = [IO.File]::ReadAllText($file.FullName)
     $text = [regex]::Replace($text, '<xref href="([^"]+)"[^>]*></xref>', {
@@ -35,6 +35,13 @@ foreach ($file in Get-ChildItem reference/*.md) {
         '`' + $name.Split('.')[-1] + '`'
     })
     $text = $text -replace '<code class="(?:typeparamref|paramref)">([^<]+)</code>', '`$1`'
+    # DocFX lists inherited commands in a random order, so sort them to avoid needless changes
+    $text = [regex]::Replace($text, '(?s)(?<=#### Inherited Members\s+)\S.*?(?=\r?\n\r?\n)', {
+        param($match)
+        $members = $match.Value -split ',\s*\r?\n'
+        [Array]::Sort($members, [StringComparer]::Ordinal)
+        $members -join ", `n"
+    })
     [IO.File]::WriteAllText($file.FullName, $text)
 }
 

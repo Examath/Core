@@ -22,12 +22,12 @@ public class IntQ : Question<int, TextBoxInput>, IQuestionBlock, IAskerBlock
 
 #### Inherited Members
 
-[Question<int, TextBoxInput\>.Label](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Label), 
 [Question<int, TextBoxInput\>.HelpText](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_HelpText), 
 [Question<int, TextBoxInput\>.IsFocused](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_IsFocused), 
+[Question<int, TextBoxInput\>.Label](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Label), 
+[Question<int, TextBoxInput\>.ToString\(\)](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_ToString), 
 [Question<int, TextBoxInput\>.UpdateSourceTrigger](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_UpdateSourceTrigger), 
-[Question<int, TextBoxInput\>.Value](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Value), 
-[Question<int, TextBoxInput\>.ToString\(\)](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_ToString)
+[Question<int, TextBoxInput\>.Value](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Value)
 
 ## Constructors
 

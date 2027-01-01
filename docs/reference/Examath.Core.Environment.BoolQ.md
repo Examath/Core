@@ -22,12 +22,12 @@ public class BoolQ : Question<bool, CheckBoxInput>, IQuestionBlock, IAskerBlock
 
 #### Inherited Members
 
-[Question<bool, CheckBoxInput\>.Label](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Label), 
 [Question<bool, CheckBoxInput\>.HelpText](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_HelpText), 
 [Question<bool, CheckBoxInput\>.IsFocused](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_IsFocused), 
+[Question<bool, CheckBoxInput\>.Label](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Label), 
+[Question<bool, CheckBoxInput\>.ToString\(\)](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_ToString), 
 [Question<bool, CheckBoxInput\>.UpdateSourceTrigger](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_UpdateSourceTrigger), 
-[Question<bool, CheckBoxInput\>.Value](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Value), 
-[Question<bool, CheckBoxInput\>.ToString\(\)](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_ToString)
+[Question<bool, CheckBoxInput\>.Value](Examath.Core.Environment.Question\-2.md\#Examath\_Core\_Environment\_Question\_2\_Value)
 
 ## Constructors
 

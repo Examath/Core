@@ -23,26 +23,26 @@ public class InternalPluginHost : PluginHost, INotifyPropertyChanged, INotifyPro
 
 #### Inherited Members
 
-[PluginHost.\_Type](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_\_Type), 
-[PluginHost.EMPTY\_NAME](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_EMPTY\_NAME), 
-[PluginHost.\_Env](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_\_Env), 
-[PluginHost.\_Plugin](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_\_Plugin), 
-[PluginHost.FileName](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_FileName), 
-[PluginHost.IsPluginLoaded](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_IsPluginLoaded), 
-[PluginHost.Name](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Name), 
-[PluginHost.Colour](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Colour), 
-[PluginHost.Tooltip](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Tooltip), 
-[PluginHost.Load\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Load), 
-[PluginHost.CreateInstanceOfPluginType\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_CreateInstanceOfPluginType), 
 [PluginHost.CallSetup\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_CallSetup), 
 [PluginHost.CanExecute](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_CanExecute), 
 [PluginHost.CheckCanExecute\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_CheckCanExecute), 
+[PluginHost.Colour](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Colour), 
+[PluginHost.CreateInstanceOfPluginType\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_CreateInstanceOfPluginType), 
+[PluginHost.EMPTY\_NAME](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_EMPTY\_NAME), 
 [PluginHost.ExecuteAsync\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_ExecuteAsync), 
-[PluginHost.ReloadAsync\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_ReloadAsync), 
-[PluginHost.Rename\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Rename), 
-[PluginHost.ReloadCommand](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_ReloadCommand), 
 [PluginHost.ExecuteCommand](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_ExecuteCommand), 
-[PluginHost.RenameCommand](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_RenameCommand)
+[PluginHost.FileName](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_FileName), 
+[PluginHost.IsPluginLoaded](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_IsPluginLoaded), 
+[PluginHost.Load\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Load), 
+[PluginHost.Name](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Name), 
+[PluginHost.ReloadAsync\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_ReloadAsync), 
+[PluginHost.ReloadCommand](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_ReloadCommand), 
+[PluginHost.RenameCommand](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_RenameCommand), 
+[PluginHost.Rename\(\)](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Rename), 
+[PluginHost.Tooltip](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_Tooltip), 
+[PluginHost.\_Env](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_\_Env), 
+[PluginHost.\_Plugin](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_\_Plugin), 
+[PluginHost.\_Type](Examath.Core.Plugin.PluginHost.md\#Examath\_Core\_Plugin\_PluginHost\_\_Type)
 
 ## Constructors
 

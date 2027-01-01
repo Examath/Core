@@ -29,31 +29,31 @@ The type of model
 
 #### Inherited Members
 
+[FileManipulationObject.CanSave\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_CanSave), 
+[FileManipulationObject.ChangesCount](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_ChangesCount), 
+[FileManipulationObject.CreateFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_CreateFile), 
+[FileManipulationObject.CreateOrOpen\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_CreateOrOpen), 
 [FileManipulationObject.FileLocation](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_FileLocation), 
 [FileManipulationObject.FileName](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_FileName), 
-[FileManipulationObject.CreateFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_CreateFile), 
-[FileManipulationObject.LoadFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_LoadFile), 
+[FileManipulationObject.IsModified](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_IsModified), 
+[FileManipulationObject.IsUserReadyToPartWithCurrentFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_IsUserReadyToPartWithCurrentFile), 
+[FileManipulationObject.LastChangeDescription](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_LastChangeDescription), 
 [FileManipulationObject.LoadFileAsync\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_LoadFileAsync), 
-[FileManipulationObject.SaveFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveFile), 
-[FileManipulationObject.SaveFileAsync\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveFileAsync), 
-[FileManipulationObject.TryLoad\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_TryLoad), 
+[FileManipulationObject.LoadFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_LoadFile), 
+[FileManipulationObject.NotifyChange\(object?, EventArgs?\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_NotifyChange\_System\_Object\_System\_EventArgs\_), 
+[FileManipulationObject.OnLoadError\(Exception\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_OnLoadError\_System\_Exception\_), 
+[FileManipulationObject.OpenCommand](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_OpenCommand), 
 [FileManipulationObject.Open\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_Open), 
 [FileManipulationObject.Open\(string, bool\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_Open\_System\_String\_System\_Boolean\_), 
-[FileManipulationObject.CreateOrOpen\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_CreateOrOpen), 
-[FileManipulationObject.OnLoadError\(Exception\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_OnLoadError\_System\_Exception\_), 
-[FileManipulationObject.ChangesCount](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_ChangesCount), 
-[FileManipulationObject.IsModified](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_IsModified), 
-[FileManipulationObject.LastChangeDescription](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_LastChangeDescription), 
-[FileManipulationObject.NotifyChange\(object?, EventArgs?\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_NotifyChange\_System\_Object\_System\_EventArgs\_), 
 [FileManipulationObject.ResetNotifyChanges\(string\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_ResetNotifyChanges\_System\_String\_), 
-[FileManipulationObject.IsUserReadyToPartWithCurrentFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_IsUserReadyToPartWithCurrentFile), 
-[FileManipulationObject.ShowUnsavedChangesPrompt\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_ShowUnsavedChangesPrompt), 
-[FileManipulationObject.CanSave\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_CanSave), 
-[FileManipulationObject.Save\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_Save), 
-[FileManipulationObject.SaveAs\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveAs), 
 [FileManipulationObject.SaveAsCommand](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveAsCommand), 
+[FileManipulationObject.SaveAs\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveAs), 
 [FileManipulationObject.SaveCommand](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveCommand), 
-[FileManipulationObject.OpenCommand](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_OpenCommand)
+[FileManipulationObject.SaveFileAsync\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveFileAsync), 
+[FileManipulationObject.SaveFile\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_SaveFile), 
+[FileManipulationObject.Save\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_Save), 
+[FileManipulationObject.ShowUnsavedChangesPrompt\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_ShowUnsavedChangesPrompt), 
+[FileManipulationObject.TryLoad\(\)](Examath.Core.Model.FileManipulationObject.md\#Examath\_Core\_Model\_FileManipulationObject\_TryLoad)
 
 ## Examples
 

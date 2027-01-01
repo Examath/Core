@@ -18,8 +18,8 @@ public class Log : OutputBase
 #### Inherited Members
 
 [OutputBase.OutBlock\(Block, ConsoleStyle, string\)](Examath.Core.Environment.OutputBase.md\#Examath\_Core\_Environment\_OutputBase\_OutBlock\_System\_Windows\_Documents\_Block\_Examath\_Core\_Environment\_ConsoleStyle\_System\_String\_), 
-[OutputBase.Out\(object, ConsoleStyle\)](Examath.Core.Environment.OutputBase.md\#Examath\_Core\_Environment\_OutputBase\_Out\_System\_Object\_Examath\_Core\_Environment\_ConsoleStyle\_), 
-[OutputBase.OutException\(Exception, string\)](Examath.Core.Environment.OutputBase.md\#Examath\_Core\_Environment\_OutputBase\_OutException\_System\_Exception\_System\_String\_)
+[OutputBase.OutException\(Exception, string\)](Examath.Core.Environment.OutputBase.md\#Examath\_Core\_Environment\_OutputBase\_OutException\_System\_Exception\_System\_String\_), 
+[OutputBase.Out\(object, ConsoleStyle\)](Examath.Core.Environment.OutputBase.md\#Examath\_Core\_Environment\_OutputBase\_Out\_System\_Object\_Examath\_Core\_Environment\_ConsoleStyle\_)
 
 ## Remarks
 
