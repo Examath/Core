@@ -182,7 +182,13 @@ namespace Examath.Core.Environment
         /// <param name="style">The style of message</param>
         public override void Out(object message, ConsoleStyle style = ConsoleStyle.Unset)
         {
-            Section section = new(new Paragraph(new Run(message.ToString())));
+			if (!Application.Current.Dispatcher.CheckAccess())
+			{
+				Application.Current.Dispatcher.Invoke(() => Out(message, style));
+				return;
+			}
+
+			Section section = new(new Paragraph(new Run(message.ToString())));
             OutBlock(section, style);
         }
 
