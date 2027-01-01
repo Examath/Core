@@ -25,10 +25,10 @@ jobs:
       - name: Check that the committed Markdown is up to date
         shell: powershell
         run: |
-          if (git status --porcelain docs llms.txt) {
-              git --no-pager diff --stat
-              throw 'Run docs/Build-Docs.ps1 and commit the result.'
-          }
+          # Staging first ignores differences in line endings
+          git add docs llms.txt
+          git --no-pager diff --cached --stat --exit-code
+          if ($LASTEXITCODE -ne 0) { throw 'Run docs/Build-Docs.ps1 and commit the result.' }
 
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/master'
