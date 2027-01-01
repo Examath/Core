@@ -18,13 +18,14 @@ namespace Examath.Core.Environment
 
         /// <summary>
         /// Adds a tooltip containing either a timestamp or <paramref name="tooltip"/> to the <paramref name="block"/>.
-        /// This must be oveidden to style and add the block.
+        /// This must be overridden to style and add the block.
         /// </summary>
         /// <remarks>
         /// Use <see cref="Out(object, ConsoleStyle)"/> if formatting is not needed.
         /// </remarks>
         /// <param name="block">The paragraph to output</param>
         /// <param name="style">The style of message, similar to Out()</param>
+        /// <param name="tooltip">The tooltip of the block. By default the timestamp is used.</param>
         public virtual void OutBlock(Block block, ConsoleStyle style = ConsoleStyle.Unset, string tooltip = "")
         {
             // Tooltip / DateStamp

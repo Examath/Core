@@ -21,6 +21,9 @@ namespace Examath.Core.Model
         /// </summary>
         public string? Property { get; private set; }
 
+        /// <summary>
+        /// Gets when the change was made
+        /// </summary>
         public DateTime Created { get; private set; } = DateTime.Now;
 
         /// <summary>

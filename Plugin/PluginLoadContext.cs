@@ -15,12 +15,13 @@ namespace Examath.Core.Plugin
         /// <summary>
         /// Create a new plugin load context
         /// </summary>
-        /// <param name="pluginPath"></param>
+        /// <param name="pluginPath">Path of the plugin's main assembly, used to find its dependencies</param>
         public PluginLoadContext(string pluginPath) : base(isCollectible: true)
         {
             _Resolver = new AssemblyDependencyResolver(pluginPath);
         }
 
+        /// <inheritdoc/>
         protected override Assembly? Load(AssemblyName assemblyName)
         {
             string? assemblyPath = _Resolver.ResolveAssemblyToPath(assemblyName);
@@ -32,6 +33,7 @@ namespace Examath.Core.Plugin
             return null;
         }
 
+        /// <inheritdoc/>
         protected override IntPtr LoadUnmanagedDll(string unmanagedDllName)
         {
             string? libraryPath = _Resolver.ResolveUnmanagedDllToPath(unmanagedDllName);

@@ -100,12 +100,12 @@ namespace Examath.Core.Environment
     }
 
     /// <summary>
-    /// Represents a question that accepts a <see cref="bool"/> using a <see cref="CheckBox"/>
+    /// Represents a question that accepts an <see cref="int"/> using a <see cref="TextBox"/>
     /// </summary>
     public class IntQ : Question<int, TextBoxInput>
     {
         /// <summary>
-        /// Creates a new question that accepts a <see cref="bool"/> using a <see cref="CheckBox"/>
+        /// Creates a new question that accepts an <see cref="int"/> using a <see cref="TextBox"/>
         /// </summary>
         public IntQ(int defaultValue = 0, string label = "") : base(defaultValue, label)
         {

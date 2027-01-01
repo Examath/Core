@@ -16,6 +16,14 @@ namespace Examath.Core.Converters
     /// </remarks>
     public class MultiplyConverter : IMultiValueConverter
     {
+        /// <summary>
+        /// Multiplies all <see cref="double"/> values, and the <paramref name="parameter"/> if it is also a <see cref="double"/>
+        /// </summary>
+        /// <param name="values">The values to multiply. Other types are ignored.</param>
+        /// <param name="targetType">Not used</param>
+        /// <param name="parameter">An optional extra factor</param>
+        /// <param name="culture">Not used</param>
+        /// <returns>The product</returns>
         public object Convert(object[] values, Type targetType, object parameter, CultureInfo culture)
         {
             double result = 1.0;
@@ -30,6 +38,10 @@ namespace Examath.Core.Converters
             return result;
         }
 
+        /// <summary>
+        /// Not supported
+        /// </summary>
+        /// <exception cref="Exception">Always thrown</exception>
         public object[] ConvertBack(object value, Type[] targetTypes, object parameter, CultureInfo culture)
         {
             throw new Exception("Not implemented");

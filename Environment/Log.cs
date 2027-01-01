@@ -12,6 +12,9 @@ namespace Examath.Core.Environment
     /// <summary>
     /// Represents the method of outputting to a section inside an <see cref="Env"/> console.
     /// </summary>
+    /// <remarks>
+    /// Only <see cref="OutputBase.OutException(Exception, string)"/> is thread safe. Call the other methods from the UI thread.
+    /// </remarks>
     public class Log : OutputBase
     {
         #region Init
@@ -35,7 +38,7 @@ namespace Examath.Core.Environment
 
         #endregion
 
-        #region Console Proeprties
+        #region Console Properties
 
         /// <summary>
         /// The section containing the displayed output of this class
@@ -72,6 +75,7 @@ namespace Examath.Core.Environment
             Output.Dispatcher.InvokeAsync(() => block.BringIntoView(), System.Windows.Threading.DispatcherPriority.Background);
         }
 
+        /// <inheritdoc/>
         public override void Out(object message, ConsoleStyle type = ConsoleStyle.Unset)
         {
             Paragraph paragraph = new(new Run(message.ToString()));

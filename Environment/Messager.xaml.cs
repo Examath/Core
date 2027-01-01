@@ -164,6 +164,16 @@ namespace Examath.Core.Environment
             return messager.Result;
         }
 
+        /// <summary>
+        /// Shows the message of an exception in an error-styled dialog
+        /// </summary>
+        /// <param name="e">The exception to show</param>
+        /// <param name="context">Currently unused</param>
+        /// <param name="isCancelButtonVisible">When true the cancel button is visible</param>
+        /// <param name="isNoButtonVisible">When true the no button is visible</param>
+        /// <param name="yesButtonText">Overrides the yes button text</param>
+        /// <param name="noButtonText">Sets the text of the no button, and ensures it is visible</param>
+        /// <returns>The same results as <see cref="Out"/></returns>
         public static DialogResult OutException(
             Exception e,
             string context = "",

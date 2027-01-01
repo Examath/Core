@@ -17,7 +17,7 @@ namespace Examath.Core.Model
     /// <remarks>
     /// <para>
     ///     Exposes a <see cref="FileLocation"/> property and <see cref="Open()"/>, <see cref="Save"/> and <see cref="SaveAs"/> commands.
-    ///     The <see cref="SaveFileAsync"/>, <see cref="LoadFile"/> and <see cref="LoadFileAsync"/> methods must be implemented by derivied type.
+    ///     The <see cref="SaveFileAsync"/>, <see cref="LoadFile"/> and <see cref="LoadFileAsync"/> methods must be implemented by derived types.
     /// </para>
     /// </remarks>
     public abstract partial class FileManipulationObject : ObservableObject
@@ -138,7 +138,7 @@ namespace Examath.Core.Model
         /// </summary>
         /// <remarks>
         /// Checks if <see cref="IsUserReadyToPartWithCurrentFile"/> before executing. 
-        /// Also sets <see cref="FileLocation"/> to the result of the dialog if succesfully loaded.
+        /// Also sets <see cref="FileLocation"/> to the result of the dialog if successfully loaded.
         /// </remarks>
         [RelayCommand]
         public async Task Open()
@@ -305,7 +305,7 @@ namespace Examath.Core.Model
         /// <summary>
         /// Updates <see cref="SaveCommand"/> can execute and other properties
         /// </summary>
-        /// <param name="label">The object that made the last change. It's ToString is added to <see cref="ChangesDescription"/> if it is not null</param>
+        /// <param name="label">The object that made the last change. It's ToString is added to <see cref="LastChangeDescription"/> if it is not null</param>
         /// <param name="e"></param>
         public void NotifyChange(object? label = null, EventArgs? e = null)
         {
@@ -319,7 +319,7 @@ namespace Examath.Core.Model
         /// <summary>
         /// Resets properties associated with <see cref="NotifyChange(object?, EventArgs?)"/>
         /// </summary>
-        /// <param name="label">Label for <see cref="ChangesDescription"/>, by default 'Saved'</param>
+        /// <param name="label">Label for <see cref="LastChangeDescription"/>, by default 'Saved'</param>
         public void ResetNotifyChanges(string label = "Saved")
         {
             ChangesCount = 0;
