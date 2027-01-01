@@ -108,7 +108,7 @@ namespace Examath.Core.Model
 		/// <summary>
 		/// Returns the file filter for xml files (<c>*.xml</c>)
 		/// </summary>
-		public static readonly FileFilter Xml = new("All files", false, "*.*");
+		public static readonly FileFilter Xml = new("Xml files", false, "*.xml");
 
 		/// <summary>
 		/// Image formats supported by <see cref="System.Drawing.Bitmap"/>

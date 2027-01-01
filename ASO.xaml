@@ -7,5 +7,6 @@
         <ResourceDictionary Source="Parts/ListView.xaml"/>
         <ResourceDictionary Source="Parts/Menu.xaml"/>
         <ResourceDictionary Source="Parts/Panels.xaml"/>
+        <ResourceDictionary Source="Parts/Custom.xaml"/>
     </ResourceDictionary.MergedDictionaries>
 </ResourceDictionary>
