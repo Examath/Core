@@ -17,8 +17,22 @@ using System.Windows.Shapes;
 namespace Examath.Core.Environment
 {
     /// <summary>
-    /// Interaction logic for Asker.xaml
+    /// A dialog that asks the user one or more questions
     /// </summary>
+    /// <remarks>
+    /// Answers are written back even if the dialog is cancelled, so check the result of <see cref="Show"/> before using them.
+    /// </remarks>
+    /// <example>
+    /// <code language="csharp">
+    /// StringQ name = new(label: "Name");
+    /// BoolQ isUrgent = new(content: "Urgent");
+    /// 
+    /// if (Asker.Show(new("New task", canCancel: true), name, isUrgent))
+    /// {
+    ///     Env.Default.Out($"{name.Value}, urgent: {isUrgent.Value}");
+    /// }
+    /// </code>
+    /// </example>
     public partial class Asker : Window
     {
         private IAskerBlock[] _AskerBlocks;

@@ -15,6 +15,16 @@ namespace Examath.Core.Model
     /// Represents a ViewModel that can be loaded from and saved to an XML file of type <typeparamref name="T"/>
     /// </summary>
     /// <typeparam name="T">The type of model</typeparam>
+    /// <example>
+    /// <code language="csharp">
+    /// public class NotesFile : XMLFileObject&lt;Notes&gt;
+    /// {
+    ///     public NotesFile() : base(new FileFilter("Notes", "*.xml")) { }
+    /// 
+    ///     public override void CreateFile() => Data = new();
+    /// }
+    /// </code>
+    /// </example>
     public abstract class XMLFileObject<T> : FileManipulationObject where T : ObservableObject
     {
         /// <summary>

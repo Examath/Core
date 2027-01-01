@@ -11,6 +11,16 @@ namespace Examath.Core.Plugin
     /// <summary>
     /// Represents an interface for a plugin
     /// </summary>
+    /// <example>
+    /// <code language="csharp">
+    /// public class Echo : Plugin, IExecute
+    /// {
+    ///     public override object Tooltip => "Repeats a message";
+    /// 
+    ///     public void Execute(Env e) => e.Out(e.In("Enter message to echo"));
+    /// }
+    /// </code>
+    /// </example>
     public interface IPlugin
     {
         /// <summary>

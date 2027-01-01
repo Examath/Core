@@ -25,23 +25,18 @@ namespace Examath.Core.Environment
     ///         <see cref="StartLog(string)"/>
     ///     </item>
     /// </list>
-    /// Example usage:
-    /// <code>
-    /// XAML FlowDocumentScrollViewer                
-    ///     x:Name="OutputContainer"                
-    ///     Foreground="{StaticResource ForegroundColourKey}"                
-    ///     Grid.Row="4"                
-    ///     Margin="2"                
-    ///     VerticalScrollBarVisibility="Auto" Grid.Column="2"                
-    ///     DataContext="{Binding Env}"                
-    ///     Document="{Binding Output}"
-    /// C#:
-    ///     private Env _Env = new();
-    ///     ...        
-    ///         Env.Default = Env;
-    ///         Env.Model = _XModel;
-    /// </code>
     /// </remarks>
+    /// <example>
+    /// Display the console in a window whose DataContext has an <c>Env</c> property:
+    /// <code language="xaml">
+    /// &lt;FlowDocumentScrollViewer Document="{Binding Env.Output}"/&gt;
+    /// </code>
+    /// Then make it the default and write to it:
+    /// <code language="csharp">
+    /// Env.Default = Env;
+    /// Env.Default.Out("Ready", ConsoleStyle.NewBlockStyle);
+    /// </code>
+    /// </example>
     public partial class Env : OutputBase
     {
 
