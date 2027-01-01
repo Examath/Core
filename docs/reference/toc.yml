@@ -1,0 +1,147 @@
+### YamlMime:TableOfContent
+- name: Examath.Core.Controls
+  href: Examath.Core.Controls.md
+  items:
+  - name: Classes
+  - name: BoolOutput
+    href: Examath.Core.Controls.BoolOutput.md
+  - name: DirectoryPicker
+    href: Examath.Core.Controls.DirectoryPicker.md
+  - name: ExceedableProgressBar
+    href: Examath.Core.Controls.ExceedableProgressBar.md
+  - name: FilePicker
+    href: Examath.Core.Controls.FilePicker.md
+- name: Examath.Core.Converters
+  href: Examath.Core.Converters.md
+  items:
+  - name: Classes
+  - name: EnumToItemsSource
+    href: Examath.Core.Converters.EnumToItemsSource.md
+  - name: EnumValue
+    href: Examath.Core.Converters.EnumValue.md
+  - name: EqualityConverter
+    href: Examath.Core.Converters.EqualityConverter.md
+  - name: MultiplyConverter
+    href: Examath.Core.Converters.MultiplyConverter.md
+  - name: NotConverter
+    href: Examath.Core.Converters.NotConverter.md
+  - name: StringMultiplexerConverter
+    href: Examath.Core.Converters.StringMultiplexerConverter.md
+  - name: StringSplitConverter
+    href: Examath.Core.Converters.StringSplitConverter.md
+  - name: StringSplitConverterParameter
+    href: Examath.Core.Converters.StringSplitConverterParameter.md
+  - name: ToggleButtonIndicatorPositionConverter
+    href: Examath.Core.Converters.ToggleButtonIndicatorPositionConverter.md
+- name: Examath.Core.Environment
+  href: Examath.Core.Environment.md
+  items:
+  - name: Classes
+  - name: Asker
+    href: Examath.Core.Environment.Asker.md
+  - name: AskerGroup
+    href: Examath.Core.Environment.AskerGroup.md
+  - name: AskerGroupOptions
+    href: Examath.Core.Environment.AskerGroupOptions.md
+  - name: AskerNote
+    href: Examath.Core.Environment.AskerNote.md
+  - name: AskerOptions
+    href: Examath.Core.Environment.AskerOptions.md
+  - name: BoolQ
+    href: Examath.Core.Environment.BoolQ.md
+  - name: CheckBoxInput
+    href: Examath.Core.Environment.CheckBoxInput.md
+  - name: ComboBoxInput
+    href: Examath.Core.Environment.ComboBoxInput.md
+  - name: Env
+    href: Examath.Core.Environment.Env.md
+  - name: FilePickerInput
+    href: Examath.Core.Environment.FilePickerInput.md
+  - name: IntQ
+    href: Examath.Core.Environment.IntQ.md
+  - name: ListTextBoxInput
+    href: Examath.Core.Environment.ListTextBoxInput.md
+  - name: Log
+    href: Examath.Core.Environment.Log.md
+  - name: Messager
+    href: Examath.Core.Environment.Messager.md
+  - name: OutputBase
+    href: Examath.Core.Environment.OutputBase.md
+  - name: ProgressWindow
+    href: Examath.Core.Environment.ProgressWindow.md
+  - name: ProgressWindowTask
+    href: Examath.Core.Environment.ProgressWindowTask.md
+  - name: Question<T, B>
+    href: Examath.Core.Environment.Question-2.md
+  - name: QuestionBlock
+    href: Examath.Core.Environment.QuestionBlock.md
+  - name: Searcher
+    href: Examath.Core.Environment.Searcher.md
+  - name: StringQ
+    href: Examath.Core.Environment.StringQ.md
+  - name: TextBoxInput
+    href: Examath.Core.Environment.TextBoxInput.md
+  - name: Interfaces
+  - name: IAskerBlock
+    href: Examath.Core.Environment.IAskerBlock.md
+  - name: IQuestionBlock
+    href: Examath.Core.Environment.IQuestionBlock.md
+  - name: Enums
+  - name: ConsoleStyle
+    href: Examath.Core.Environment.ConsoleStyle.md
+- name: Examath.Core.Extensions
+  href: Examath.Core.Extensions.md
+  items:
+  - name: Classes
+  - name: Extensions
+    href: Examath.Core.Extensions.Extensions.md
+- name: Examath.Core.Model
+  href: Examath.Core.Model.md
+  items:
+  - name: Classes
+  - name: DataChangedEventArgs
+    href: Examath.Core.Model.DataChangedEventArgs.md
+  - name: FileManipulationObject
+    href: Examath.Core.Model.FileManipulationObject.md
+  - name: ObjectLinkingException
+    href: Examath.Core.Model.ObjectLinkingException.md
+  - name: XMLFileObject<T>
+    href: Examath.Core.Model.XMLFileObject-1.md
+  - name: Structs
+  - name: FileFilter
+    href: Examath.Core.Model.FileFilter.md
+- name: Examath.Core.Plugin
+  href: Examath.Core.Plugin.md
+  items:
+  - name: Classes
+  - name: ExternalPluginHost
+    href: Examath.Core.Plugin.ExternalPluginHost.md
+  - name: InternalPluginHost
+    href: Examath.Core.Plugin.InternalPluginHost.md
+  - name: ObservableValidatorPlugin
+    href: Examath.Core.Plugin.ObservableValidatorPlugin.md
+  - name: Plugin
+    href: Examath.Core.Plugin.Plugin.md
+  - name: PluginHost
+    href: Examath.Core.Plugin.PluginHost.md
+  - name: PluginLoadContext
+    href: Examath.Core.Plugin.PluginLoadContext.md
+  - name: Interfaces
+  - name: IExecute
+    href: Examath.Core.Plugin.IExecute.md
+  - name: IExecuteAsync
+    href: Examath.Core.Plugin.IExecuteAsync.md
+  - name: IPlugin
+    href: Examath.Core.Plugin.IPlugin.md
+- name: Examath.Core.Utils
+  href: Examath.Core.Utils.md
+  items:
+  - name: Classes
+  - name: Between
+    href: Examath.Core.Utils.Between.md
+  - name: HSV
+    href: Examath.Core.Utils.HSV.md
+  - name: WindowPosition
+    href: Examath.Core.Utils.WindowPosition.md
+  - name: XML
+    href: Examath.Core.Utils.XML.md

@@ -12,6 +12,9 @@ namespace Examath.Core.Environment
     /// <summary>
     /// Represents the method of outputting to a section inside an <see cref="Env"/> console.
     /// </summary>
+    /// <remarks>
+    /// Only <see cref="OutputBase.OutException(Exception, string)"/> is thread safe. Call the other methods from the UI thread.
+    /// </remarks>
     public class Log : OutputBase
     {
         #region Init
@@ -35,7 +38,7 @@ namespace Examath.Core.Environment
 
         #endregion
 
-        #region Console Proeprties
+        #region Console Properties
 
         /// <summary>
         /// The section containing the displayed output of this class
@@ -52,10 +55,11 @@ namespace Examath.Core.Environment
         /// Outputs a Paragraph to this section. For custom-formatted messages
         /// </summary>
         /// <remarks>
-        /// Use <see cref="OutputBase.Out(string, ConsoleStyle)"/> if formatting is not needed.
+        /// Use <see cref="OutputBase.Out(object, ConsoleStyle)"/> if formatting is not needed.
         /// </remarks>
         /// <param name="block">The paragraph to output</param>
         /// <param name="type">The type of message, similar to Out()</param>
+        /// <param name="tooltip">The tooltip to be attached to this block</param>
         public override void OutBlock(Block block, ConsoleStyle type = ConsoleStyle.Unset, string tooltip = "")
         {
             // Standard Tooltip
@@ -71,6 +75,7 @@ namespace Examath.Core.Environment
             Output.Dispatcher.InvokeAsync(() => block.BringIntoView(), System.Windows.Threading.DispatcherPriority.Background);
         }
 
+        /// <inheritdoc/>
         public override void Out(object message, ConsoleStyle type = ConsoleStyle.Unset)
         {
             Paragraph paragraph = new(new Run(message.ToString()));

@@ -7,6 +7,9 @@ using System.Windows.Media;
 
 namespace Examath.Core.Plugin
 {
+    /// <summary>
+    /// Loads and runs an <see cref="IPlugin"/>, and exposes its state for display
+    /// </summary>
     public abstract partial class PluginHost : ObservableObject
     {
         #region Fields
@@ -38,7 +41,7 @@ namespace Examath.Core.Plugin
         #region Properties
 
         /// <summary>
-        /// Gets the filename this plugin was loaded from. This is not he file location.
+        /// Gets the filename this plugin was loaded from. This is not the file location.
         /// </summary>
         public abstract string FileName { get; }
 
@@ -74,7 +77,7 @@ namespace Examath.Core.Plugin
 
         private object _Tooltip;
         /// <summary>
-        /// Gets the tooltip of this plugin. This is set to <see cref="IPlugin.Tooltip"/> on etup
+        /// Gets the tooltip of this plugin. This is set to <see cref="IPlugin.Tooltip"/> on setup
         /// </summary>
         public object Tooltip
         {

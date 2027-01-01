@@ -1,0 +1,10 @@
+# Hides generated code, and members inherited from .NET and WPF
+apiRules:
+  - exclude:
+      uidRegex: ^XamlGeneratedNamespace
+  - exclude:
+      uidRegex: ^(System|CommunityToolkit)\.
+      type: Member
+  - exclude:
+      uidRegex: \.InitializeComponent$
+      type: Method

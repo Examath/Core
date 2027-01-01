@@ -97,11 +97,19 @@ namespace Examath.Core.Environment
         }
     }
 
+    /// <summary>
+    /// Groups several blocks inside an <see cref="Expander"/> in the <see cref="Asker"/> dialog
+    /// </summary>
     public class AskerGroup : IAskerBlock
     {
         private AskerGroupOptions _AskerGroupOptions;
         private IAskerBlock[] _AskerBlocks;
 
+        /// <summary>
+        /// Creates a group of blocks
+        /// </summary>
+        /// <param name="askerGroupOptions">The header and initial state. Use null for default.</param>
+        /// <param name="askerBlocks">The blocks to display in this group</param>
         public AskerGroup(AskerGroupOptions? askerGroupOptions, params IAskerBlock[] askerBlocks)
         {
             _AskerGroupOptions = askerGroupOptions ?? new();
@@ -128,6 +136,11 @@ namespace Examath.Core.Environment
             FinishBlocks((ListBox)((Expander)control).Content, _AskerBlocks);
         }
 
+        /// <summary>
+        /// Adds the control of each block to a <see cref="ListBox"/>, skipping null blocks
+        /// </summary>
+        /// <param name="listBox">The list to add to</param>
+        /// <param name="_AskerBlocks">The blocks to add</param>
         public static void PopulateBlocks(ListBox listBox, IAskerBlock[] _AskerBlocks)
         {
             foreach (IAskerBlock askerBlock in _AskerBlocks)
@@ -136,6 +149,11 @@ namespace Examath.Core.Environment
             }
         }
 
+        /// <summary>
+        /// Finishes each block, which writes back the answers. Does nothing if any block is null.
+        /// </summary>
+        /// <param name="listbox">The list filled by <see cref="PopulateBlocks"/></param>
+        /// <param name="_AskerBlocks">The same blocks that were added</param>
         public static void FinishBlocks(ListBox listbox, IAskerBlock[] _AskerBlocks)
         {
             if (listbox.Items.Count == _AskerBlocks.Length)
@@ -148,11 +166,25 @@ namespace Examath.Core.Environment
         }
     }
 
+    /// <summary>
+    /// Represents the options of an <see cref="AskerGroup"/>
+    /// </summary>
     public class AskerGroupOptions
     {
+        /// <summary>
+        /// Gets the heading of the group
+        /// </summary>
         public string Header { get; private set; }
+        /// <summary>
+        /// Gets whether the group starts expanded
+        /// </summary>
         public bool IsExpanded { get; private set; }
 
+        /// <summary>
+        /// Creates a new <see cref="AskerGroupOptions"/> instance
+        /// </summary>
+        /// <param name="header">The heading of the group</param>
+        /// <param name="isExpanded">Whether the group starts expanded</param>
         public AskerGroupOptions(string header = "Group", bool isExpanded = false)
         {
             Header = header;

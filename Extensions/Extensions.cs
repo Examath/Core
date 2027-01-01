@@ -12,7 +12,7 @@ namespace Examath.Core.Extensions
     public static class Extensions
     {
         /// <summary>
-        /// Checks whether this string is null or in the ASO format for null refrence
+        /// Checks whether this string is null or in the ASO format for null reference
         /// </summary>
         /// <param name="value">the string to check</param>
         /// <returns>True if <paramref name="value"/> parameter is either <see cref="string.IsNullOrEmpty(string?)"/>or is the string "null"</returns>

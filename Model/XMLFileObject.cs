@@ -15,6 +15,16 @@ namespace Examath.Core.Model
     /// Represents a ViewModel that can be loaded from and saved to an XML file of type <typeparamref name="T"/>
     /// </summary>
     /// <typeparam name="T">The type of model</typeparam>
+    /// <example>
+    /// <code language="csharp">
+    /// public class NotesFile : XMLFileObject&lt;Notes&gt;
+    /// {
+    ///     public NotesFile() : base(new FileFilter("Notes", "*.xml")) { }
+    /// 
+    ///     public override void CreateFile() => Data = new();
+    /// }
+    /// </code>
+    /// </example>
     public abstract class XMLFileObject<T> : FileManipulationObject where T : ObservableObject
     {
         /// <summary>
@@ -74,7 +84,7 @@ namespace Examath.Core.Model
         }
 
         /// <summary>
-        /// Deserializes XML data from the file at <see cref="FileLocation"/> to <see cref="Data"/>.
+        /// Deserializes XML data from the file at <see cref="FileManipulationObject.FileLocation"/> to <see cref="Data"/>.
         /// </summary>
         public override void LoadFile()
         {
@@ -87,7 +97,7 @@ namespace Examath.Core.Model
         }
 
         /// <summary>
-        /// Deserializes XML data from the file at <see cref="FileLocation"/> to <see cref="Data"/> asynchronously.
+        /// Deserializes XML data from the file at <see cref="FileManipulationObject.FileLocation"/> to <see cref="Data"/> asynchronously.
         /// </summary>
         public override async Task LoadFileAsync()
         {
@@ -100,7 +110,7 @@ namespace Examath.Core.Model
         }
 
         /// <summary>
-        /// Serialises <see cref="Data"/> to the file at <see cref="FileLocation"/>
+        /// Serialises <see cref="Data"/> to the file at <see cref="FileManipulationObject.FileLocation"/>
         /// </summary>
         public override void SaveFile()
         {
@@ -113,7 +123,7 @@ namespace Examath.Core.Model
         }
 
         /// <summary>
-        /// Serialises <see cref="Data"/> to the file at <see cref="FileLocation"/> asynchronously
+        /// Serialises <see cref="Data"/> to the file at <see cref="FileManipulationObject.FileLocation"/> asynchronously
         /// </summary>
         /// <returns></returns>
         public override async Task SaveFileAsync()

@@ -1,0 +1,6 @@
+- name: Getting started
+  href: index.md
+- name: API reference
+  href: obj/api/
+- name: XAML keys
+  href: reference/xaml-keys.md

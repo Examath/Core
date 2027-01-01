@@ -8,7 +8,7 @@ namespace Examath.Core.Model
 {
    /// <summary>
    /// Represents an exception thrown when an object reference for a
-   /// specific identifier could not be found during initialization.   /// 
+   /// specific identifier could not be found during initialization.
    /// </summary>
     public sealed class ObjectLinkingException : Exception
     {

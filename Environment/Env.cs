@@ -16,7 +16,7 @@ namespace Examath.Core.Environment
     ///     <item><see cref="object"/> <see cref="Model"/> for data</item>
     ///     <item>
     ///         Input methods <see cref="Ask(AskerOptions?, IAskerBlock[])"/> and
-    ///         <see cref="In(string)"/>
+    ///         <see cref="In(string, string)"/>
     ///     </item>
     ///     <item>
     ///         Output methods <see cref="OutBlock(Block, ConsoleStyle, string)"/>,
@@ -25,23 +25,18 @@ namespace Examath.Core.Environment
     ///         <see cref="StartLog(string)"/>
     ///     </item>
     /// </list>
-    /// Example usage:
-    /// <code>
-    /// XAML FlowDocumentScrollViewer                
-    ///     x:Name="OutputContainer"                
-    ///     Foreground="{StaticResource ForegroundColourKey}"                
-    ///     Grid.Row="4"                
-    ///     Margin="2"                
-    ///     VerticalScrollBarVisibility="Auto" Grid.Column="2"                
-    ///     DataContext="{Binding Env}"                
-    ///     Document="{Binding Output}"
-    /// C#:
-    ///     private Env _Env = new();
-    ///     ...        
-    ///         Env.Default = Env;
-    ///         Env.Model = _XModel;
-    /// </code>
     /// </remarks>
+    /// <example>
+    /// Display the console in a window whose DataContext has an <c>Env</c> property:
+    /// <code language="xaml">
+    /// &lt;FlowDocumentScrollViewer Document="{Binding Env.Output}"/&gt;
+    /// </code>
+    /// Then make it the default and write to it:
+    /// <code language="csharp">
+    /// Env.Default = Env;
+    /// Env.Default.Out("Ready", ConsoleStyle.NewBlockStyle);
+    /// </code>
+    /// </example>
     public partial class Env : OutputBase
     {
 
@@ -62,7 +57,7 @@ namespace Examath.Core.Environment
 
         #endregion
 
-        #region Console Proeprties
+        #region Console Properties
 
         /// <summary>
         /// Gets or sets output of this console
@@ -73,7 +68,7 @@ namespace Examath.Core.Environment
         /// Gets or sets the maximum number of blocks allowed in the console.
         /// </summary>
         /// <remarks>
-        /// If the number of bocks exceed this when a new block is added, then the first block will be removed.
+        /// If the number of blocks exceed this when a new block is added, then the first block will be removed.
         /// </remarks>
         public int ConsoleEntriesMaxLength { get; set; } = 1000;
 
@@ -119,7 +114,7 @@ namespace Examath.Core.Environment
         /// </summary>
         /// <param name="question">Title of dialog</param>
         /// <param name="defaultValue">The default string value shown in the dialog, by default an empty string</param>
-        /// <returns>A string that may contain input from the user. This may be blank.</returns>
+        /// <returns>The text in the box when the dialog closed, even if the user closed the window instead of pressing Ok. This may be blank.</returns>
         public string In(string question = "Enter input", string defaultValue = "")
         {
             StringQ stringQ = new(defaultValue: defaultValue);
@@ -137,10 +132,11 @@ namespace Examath.Core.Environment
         /// <remarks>
         /// Use <see cref="Out(object, ConsoleStyle)"/> if formatting is not needed.
         /// If the block already exists inside <see cref="Output"/>, then it's moved to last.
+        /// This is not thread safe. Call it from the UI thread.
         /// </remarks>
         /// <param name="block">The section to output</param>
         /// <param name="style">The style of message</param>
-        /// <param name="tooltip">An optional tooltip fot the block. By default the timestamp is added.</param>
+        /// <param name="tooltip">An optional tooltip for the block. By default the timestamp is added.</param>
         public override void OutBlock(Block block, ConsoleStyle style = ConsoleStyle.Unset, string tooltip = "")
         {
             // Standard Tooltip
@@ -178,17 +174,29 @@ namespace Examath.Core.Environment
         /// <summary>
         /// Outputs a string to this environment console.
         /// </summary>
+        /// <remarks>
+        /// This is thread safe.
+        /// </remarks>
         /// <param name="message">The string to print to the console</param>
         /// <param name="style">The style of message</param>
         public override void Out(object message, ConsoleStyle style = ConsoleStyle.Unset)
         {
-            Section section = new(new Paragraph(new Run(message.ToString())));
+			if (!Application.Current.Dispatcher.CheckAccess())
+			{
+				Application.Current.Dispatcher.Invoke(() => Out(message, style));
+				return;
+			}
+
+			Section section = new(new Paragraph(new Run(message.ToString())));
             OutBlock(section, style);
         }
 
         /// <summary>
         /// Creates a new <see cref="Log"/> and adds it to this console as a <see cref="Section"/>
         /// </summary>
+        /// <remarks>
+        /// This is not thread safe. Call it from the UI thread.
+        /// </remarks>
         /// <param name="title">Optional heading for this <see cref="Log"/></param>
         /// <returns>The new <see cref="Log"/></returns>
         public Log StartLog(string title = "")
