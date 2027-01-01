@@ -16,7 +16,7 @@ using System.Windows.Shapes;
 namespace Examath.Core.Controls
 {
     /// <summary>
-    /// Unfinished progress bar control. It has no properties yet.
+    /// Progress bar that visually indicates if value has been exceeded
     /// </summary>
     public class ExceedableProgressBar : Control
     {

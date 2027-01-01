@@ -12,7 +12,7 @@ Represents a control for picking directories
 
  [ExceedableProgressBar](Examath.Core.Controls.ExceedableProgressBar.md)
 
-Unfinished progress bar control. It has no properties yet.
+Progress bar that visually indicates if value has been exceeded
 
  [FilePicker](Examath.Core.Controls.FilePicker.md)
 

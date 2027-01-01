@@ -3,7 +3,7 @@
 Namespace: [Examath.Core.Controls](Examath.Core.Controls.md)  
 Assembly: Examath.Core.dll  
 
-Unfinished progress bar control. It has no properties yet.
+Progress bar that visually indicates if value has been exceeded
 
 ```csharp
 public class ExceedableProgressBar : Control, IAnimatable, ISupportInitialize, IFrameworkInputElement, IInputElement, IQueryAmbient

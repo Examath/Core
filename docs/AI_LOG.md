@@ -3,8 +3,9 @@
 
 | Date | What | AI share | Reviewed by Paul |
 |---|---|---|---|
-| 2027-01-02 | Comments for 78 members, 14 faulty comments fixed, typos, 4 examples | About a quarter of all comments; the rest are Paul's | Not yet |
-| 2027-01-02 | Docs setup: DocFX config, build script, workflow, getting started page, AGENTS.md, README | 100%, from a plan Paul revised and approved | Plan only |
+| 2027-01-02 | Comments for 78 members, 14 faulty comments fixed, typos, 4 examples | About a quarter of all comments; the rest are Paul's | Yes, with 3 comments reworded (extent inferred) |
+| 2027-01-02 | Docs setup: DocFX config, build script, workflow, getting started page, AGENTS.md, README | 100%, from a plan Paul revised and approved | Plan reviewed; files approved for release (extent inferred) |
 
 ## Firsts and milestones
 - 2027-01-02: first generated documentation site.
+- Version 2027r1: first release with generated documentation.

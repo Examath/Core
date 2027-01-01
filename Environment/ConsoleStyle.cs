@@ -29,11 +29,11 @@ namespace Examath.Core.Environment
         /// </summary>
         TimeBlockStyle,
         /// <summary>
-        /// Problem with the format of user input or a file
+        /// Invalid format provided by the user or a file
         /// </summary>
         FormatBlockStyle,
         /// <summary>
-        /// Warning
+        /// Warning message
         /// </summary>
         WarningBlockStyle,
         /// <summary>
@@ -41,7 +41,7 @@ namespace Examath.Core.Environment
         /// </summary>
         ErrorBlockStyle,
         /// <summary>
-        /// Information about the application itself
+        /// Meta information about the program itself
         /// </summary>
         MetaBlockStyle,
     }

@@ -9,7 +9,7 @@
 
 - [BoolOutput](docs/reference/Examath.Core.Controls.BoolOutput.md): A label that is coloured when true
 - [DirectoryPicker](docs/reference/Examath.Core.Controls.DirectoryPicker.md): Represents a control for picking directories
-- [ExceedableProgressBar](docs/reference/Examath.Core.Controls.ExceedableProgressBar.md): Unfinished progress bar control. It has no properties yet.
+- [ExceedableProgressBar](docs/reference/Examath.Core.Controls.ExceedableProgressBar.md): Progress bar that visually indicates if value has been exceeded
 - [FilePicker](docs/reference/Examath.Core.Controls.FilePicker.md): A text box with a browse button for choosing a file
 
 ## Examath.Core.Converters

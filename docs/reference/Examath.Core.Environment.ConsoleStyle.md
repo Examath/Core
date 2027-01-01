@@ -19,7 +19,7 @@ Error, as used by `OutException`
 
 `FormatBlockStyle = 4` 
 
-Problem with the format of user input or a file
+Invalid format provided by the user or a file
 
 
 
@@ -31,7 +31,7 @@ Heading
 
 `MetaBlockStyle = 7` 
 
-Information about the application itself
+Meta information about the program itself
 
 
 
@@ -55,7 +55,7 @@ No style is applied
 
 `WarningBlockStyle = 5` 
 
-Warning
+Warning message
 
 
 
