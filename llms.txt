@@ -1,0 +1,84 @@
+# Examath.Core
+
+> Styles, controls and other code for .NET WPF desktop apps.
+
+- [Getting started](docs/index.md)
+- [XAML keys](docs/reference/xaml-keys.md): styles, colours and templates
+
+## Examath.Core.Controls
+
+- [BoolOutput](docs/reference/Examath.Core.Controls.BoolOutput.md): A label that is coloured when true
+- [DirectoryPicker](docs/reference/Examath.Core.Controls.DirectoryPicker.md): Represents a control for picking directories
+- [ExceedableProgressBar](docs/reference/Examath.Core.Controls.ExceedableProgressBar.md): Unfinished progress bar control. It has no properties yet.
+- [FilePicker](docs/reference/Examath.Core.Controls.FilePicker.md): A text box with a browse button for choosing a file
+
+## Examath.Core.Converters
+
+- [EnumToItemsSource](docs/reference/Examath.Core.Converters.EnumToItemsSource.md): A XAML markup extension that exposes the values of an enum type as an enumerable of descriptors (Value + Label). Useful for binding enum values to ItemsControl-based controls such as ComboBox.
+- [EnumValue](docs/reference/Examath.Core.Converters.EnumValue.md): Simple descriptor that pairs an enum value with a display name.
+- [EqualityConverter](docs/reference/Examath.Core.Converters.EqualityConverter.md): Checks whether the bound value is equal to the converter parameter.
+- [MultiplyConverter](docs/reference/Examath.Core.Converters.MultiplyConverter.md): Multibinding converter for multiplying several values.
+- [NotConverter](docs/reference/Examath.Core.Converters.NotConverter.md): Performs a not operation on bound value
+- [StringMultiplexerConverter](docs/reference/Examath.Core.Converters.StringMultiplexerConverter.md): Picks one of several strings in the converter parameter using a boolean or integer value
+- [StringSplitConverter](docs/reference/Examath.Core.Converters.StringSplitConverter.md): Splits a string and returns one of its parts
+- [StringSplitConverterParameter](docs/reference/Examath.Core.Converters.StringSplitConverterParameter.md): Represents the options of a `StringSplitConverter`
+- [ToggleButtonIndicatorPositionConverter](docs/reference/Examath.Core.Converters.ToggleButtonIndicatorPositionConverter.md): Class to support animation of the ToggleButton
+
+## Examath.Core.Environment
+
+- [Asker](docs/reference/Examath.Core.Environment.Asker.md): A dialog that asks the user one or more questions
+- [AskerGroup](docs/reference/Examath.Core.Environment.AskerGroup.md): Groups several blocks inside an `Expander` in the `Asker` dialog
+- [AskerGroupOptions](docs/reference/Examath.Core.Environment.AskerGroupOptions.md): Represents the options of an `AskerGroup`
+- [AskerNote](docs/reference/Examath.Core.Environment.AskerNote.md): Outputs an `Object`, as a `Label`, in the `Asker` dialog
+- [AskerOptions](docs/reference/Examath.Core.Environment.AskerOptions.md): Representing additional options for this dialog
+- [BoolQ](docs/reference/Examath.Core.Environment.BoolQ.md): Represents a question that accepts a `Boolean` using a `CheckBox`
+- [CheckBoxInput](docs/reference/Examath.Core.Environment.CheckBoxInput.md): Represents a question that uses a `CheckBox` in the `Asker` dialog
+- [ComboBoxInput](docs/reference/Examath.Core.Environment.ComboBoxInput.md): Represents a question that uses a `ComboBox` in the `Asker` dialog
+- [ConsoleStyle](docs/reference/Examath.Core.Environment.ConsoleStyle.md): Styling for a block in the `Output` console
+- [Env](docs/reference/Examath.Core.Environment.Env.md): Represents an environment in which code and users can interact.
+- [FilePickerInput](docs/reference/Examath.Core.Environment.FilePickerInput.md): Represents a question that uses a `FilePicker` in the `Asker` dialog
+- [IAskerBlock](docs/reference/Examath.Core.Environment.IAskerBlock.md): Represents a block in the `Asker` dialog
+- [IntQ](docs/reference/Examath.Core.Environment.IntQ.md): Represents a question that accepts an `Int32` using a `TextBox`
+- [IQuestionBlock](docs/reference/Examath.Core.Environment.IQuestionBlock.md): Represents a block that asks the user a question in the `Asker` dialog
+- [ListTextBoxInput](docs/reference/Examath.Core.Environment.ListTextBoxInput.md): Represents a question that uses a `TextBox` in the `Asker` dialog to edit a list
+- [Log](docs/reference/Examath.Core.Environment.Log.md): Represents the method of outputting to a section inside an `Env` console.
+- [Messager](docs/reference/Examath.Core.Environment.Messager.md): Represents a simple dialog box, with optional yes/no/cancel. You may Messager.Out to show the dialog.
+- [OutputBase](docs/reference/Examath.Core.Environment.OutputBase.md): Represents a method of displaying messages in a console-like rich text document
+- [ProgressWindow](docs/reference/Examath.Core.Environment.ProgressWindow.md): A window that displays several progress bars
+- [ProgressWindowTask](docs/reference/Examath.Core.Environment.ProgressWindowTask.md): Represents the value of a progress bar in the `ProgressWindow`
+- [Question<T, B>](docs/reference/Examath.Core.Environment.Question-2.md): Represents a generic question and stores the answer
+- [QuestionBlock](docs/reference/Examath.Core.Environment.QuestionBlock.md): Base class for questions that bind a control in the `Asker` dialog to a property of an object
+- [Searcher](docs/reference/Examath.Core.Environment.Searcher.md): A dialog that allows the selection of an item from a pickable list
+- [StringQ](docs/reference/Examath.Core.Environment.StringQ.md): Represents a question that accepts a `String` using a `TextBox`
+- [TextBoxInput](docs/reference/Examath.Core.Environment.TextBoxInput.md): Represents a question that uses a `TextBox` in the `Asker` dialog
+
+## Examath.Core.Extensions
+
+- [Extensions](docs/reference/Examath.Core.Extensions.Extensions.md): Useful extension methods
+
+## Examath.Core.Model
+
+- [DataChangedEventArgs](docs/reference/Examath.Core.Model.DataChangedEventArgs.md): Represents an event argument for when critical data is changed
+- [FileFilter](docs/reference/Examath.Core.Model.FileFilter.md): Represents an extension filter for file dialogs
+- [FileManipulationObject](docs/reference/Examath.Core.Model.FileManipulationObject.md): Represents a viewmodel with data associated with a file
+- [ObjectLinkingException](docs/reference/Examath.Core.Model.ObjectLinkingException.md): Represents an exception thrown when an object reference for a specific identifier could not be found during initialization.
+- [XMLFileObject<T>](docs/reference/Examath.Core.Model.XMLFileObject-1.md): Represents a ViewModel that can be loaded from and saved to an XML file of type `T`
+
+## Examath.Core.Plugin
+
+- [ExternalPluginHost](docs/reference/Examath.Core.Plugin.ExternalPluginHost.md): Loads, hosts and runs an `IPlugin` derivative from a file
+- [IExecute](docs/reference/Examath.Core.Plugin.IExecute.md): Represents a plugin that can be executed by user command
+- [IExecuteAsync](docs/reference/Examath.Core.Plugin.IExecuteAsync.md): Represents a plugin that has asynchronous code that can be executed by user command
+- [InternalPluginHost](docs/reference/Examath.Core.Plugin.InternalPluginHost.md): Hosts an `IPlugin` defined at compile-time
+- [IPlugin](docs/reference/Examath.Core.Plugin.IPlugin.md): Represents an interface for a plugin
+- [ObservableValidatorPlugin](docs/reference/Examath.Core.Plugin.ObservableValidatorPlugin.md): Basic implementation of `IPlugin` that also implements property changes and validation
+- [Plugin](docs/reference/Examath.Core.Plugin.Plugin.md): Basic implementation of `IPlugin`
+- [PluginHost](docs/reference/Examath.Core.Plugin.PluginHost.md): Loads and runs an `IPlugin`, and exposes its state for display
+- [PluginLoadContext](docs/reference/Examath.Core.Plugin.PluginLoadContext.md): Represents a load context for Examath Plugins
+
+## Examath.Core.Utils
+
+- [Between](docs/reference/Examath.Core.Utils.Between.md): Conditional operator that checks if a value is within a range
+- [HSV](docs/reference/Examath.Core.Utils.HSV.md): Helper class to convert from HSV to RGB values, and generate random colors using the HSV space
+- [WindowPosition](docs/reference/Examath.Core.Utils.WindowPosition.md): Helper methods to position a window
+- [XML](docs/reference/Examath.Core.Utils.XML.md): Utilities for loading XML files

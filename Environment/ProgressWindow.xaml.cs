@@ -31,7 +31,7 @@ namespace Examath.Core.Environment
     }
 
     /// <summary>
-    /// Represents the vale of a progress bar in the <see cref="ProgressWindow"/>
+    /// Represents the value of a progress bar in the <see cref="ProgressWindow"/>
     /// </summary>
     public class ProgressWindowTask : ObservableObject, IProgress<double>
     {

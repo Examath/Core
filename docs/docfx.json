@@ -1,0 +1,28 @@
+{
+  "metadata": [
+    {
+      "src": [{ "src": "..", "files": ["Examath.Core.csproj"] }],
+      "output": "obj/api",
+      "filter": "filter.yml"
+    },
+    {
+      "src": [{ "src": "..", "files": ["Examath.Core.csproj"] }],
+      "output": "reference",
+      "filter": "filter.yml",
+      "outputFormat": "markdown"
+    }
+  ],
+  "build": {
+    "content": [
+      { "src": "obj/api", "files": ["*.yml"], "dest": "api" },
+      { "files": ["index.md", "toc.yml", "reference/xaml-keys.md"] }
+    ],
+    "output": "_site",
+    "template": ["default", "modern"],
+    "globalMetadata": {
+      "_appName": "Examath.Core",
+      "_appTitle": "Examath.Core",
+      "_enableSearch": true
+    }
+  }
+}
